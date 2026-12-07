@@ -1,28 +1,28 @@
 class Skeeper < Formula
   desc "Minimal terminal session keeper focused on session persistence"
   homepage "https://github.com/dak-ia/skeeper"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dak-ia/skeeper/releases/download/v0.1.0/skeeper-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "95f7b64f3be4c0a81c5046cf15fa9e3487a7212ed442ff97d260b45daf20e811"
+      url "https://github.com/dak-ia/skeeper/releases/download/v0.2.0/skeeper-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f4a52c0067020cb1617158f523cd8eb40afa74cc9480fad69df308bb74316344"
     end
     on_intel do
-      url "https://github.com/dak-ia/skeeper/releases/download/v0.1.0/skeeper-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0fa632a65e22738e8ac8629d44b73a95bb146730cf5a01aa619e127356cf072f"
+      url "https://github.com/dak-ia/skeeper/releases/download/v0.2.0/skeeper-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6d3b7c34afd0933c142e769e11afdeb9735fd43dd90013945b89a3cd8b63307d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dak-ia/skeeper/releases/download/v0.1.0/skeeper-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "77d5a4449f0235527527988d204baffa77d7b6cab20a272d61fea4fe3e7dc7ba"
+      url "https://github.com/dak-ia/skeeper/releases/download/v0.2.0/skeeper-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5e8c658dedddea8559d1f0fa572b894d6e70686beb9c6d51b047a89f0f011511"
     end
     on_intel do
-      url "https://github.com/dak-ia/skeeper/releases/download/v0.1.0/skeeper-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d363221aebf4fd6f5f53fbde34b8f97c7416bd5f75139e86411689a00f3cdc9"
+      url "https://github.com/dak-ia/skeeper/releases/download/v0.2.0/skeeper-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f49dc953c84fef98bf8ff462059157771840ac9d2026196ba3cf7969cb5d06c9"
     end
   end
 
